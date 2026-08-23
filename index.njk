@@ -68,14 +68,15 @@ title: JUICE
 
     {% if block.class == "Image" %}
       {% if block.description %}<p>{{ block.description }}</p>{% endif %}
-     <img src="{{ block.image.original.url }}">
+      <img src="{{ block.image.original.url }}">
       {% if block.created_at %}<p class="timestamp">{{ block.created_at | slice(0, 16) | replace("T", " ") }}</p>{% endif %}
-
     {% elif block.class == "Text" %}
       <p>{{ block.content }}</p>
+      {% if block.created_at %}<p class="timestamp">{{ block.created_at | slice(0, 16) | replace("T", " ") }}</p>{% endif %}
     {% else %}
       {% if block.image %}<img src="{{ block.image.original.url }}">{% endif %}
       {% if block.description %}<p>{{ block.description }}</p>{% endif %}
+      {% if block.created_at %}<p class="timestamp">{{ block.created_at | slice(0, 16) | replace("T", " ") }}</p>{% endif %}
     {% endif %}
   </article>
 {% endfor %}
