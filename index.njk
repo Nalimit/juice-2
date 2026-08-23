@@ -57,13 +57,21 @@ title: JUICE
 <body>
   <h1>{{ title }}</h1>
 
-  {% for block in arena.contents %}
-    <article>
-      {% if block.title %}<h2>{{ block.title }}</h2>{% endif %}
-      {% if block.image %}<img src="{{ block.image.original.url }}"></img>{% endif %}
+{% for block in arena.contents %}
+  <article>
+    {% if block.title %}<h2>{{ block.title }}</h2>{% endif %}
+
+    {% if block.class == "Image" %}
+      <img src="{{ block.image.original.url }}">
       {% if block.description %}<p>{{ block.description }}</p>{% endif %}
-      {% if block.content %}<p>{{ block.content }}</p>{% endif %}
-    </article>
-  {% endfor %}
+    {% elif block.class == "Text" %}
+      <p>{{ block.content }}</p>
+    {% else %}
+      {% if block.image %}<img src="{{ block.image.original.url }}">{% endif %}
+      {% if block.description %}<p>{{ block.description }}</p>{% endif %}
+    {% endif %}
+  </article>
+{% endfor %}
+
 </body>
 </html>
