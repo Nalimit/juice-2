@@ -7,6 +7,7 @@ title: JUICE
   <meta charset="UTF-8">
   <title>{{ title }}</title>
   <style>
+  
     body {
       max-width: 640px;
       margin: 0 auto;
@@ -22,7 +23,6 @@ title: JUICE
       font-size: 1.1rem;
       font-weight: 400;
       margin-bottom: 0.5rem;
-      letter-spacing: -0.02em;
     }
 
     article {
@@ -75,9 +75,9 @@ title: JUICE
       <p>{{ block.content }}</p>
       {% if block.created_at %}<p class="timestamp">{{ block.created_at | slice(0, 16) | replace("T", " ") }}</p>{% endif %}
     {% else %}
-      {% if block.image %}<img src="{{ block.image.original.url }}">{% endif %}
-      {% if block.description %}<p>{{ block.description }}</p>{% endif %}
-      {% if block.created_at %}<p class="timestamp">{{ block.created_at | slice(0, 16) | replace("T", " ") }}</p>{% endif %}
+     {% if block.description %}<p>{{ block.description }}</p>{% endif %}
+     {% if block.image %}<img src="{{ block.image.original.url }}">{% endif %}
+     {% if block.created_at %}<p class="timestamp">{{ block.created_at | slice(0, 16) | replace("T", " ") }}</p>{% endif %}
     {% endif %}
   </article>
 {% endfor %}
