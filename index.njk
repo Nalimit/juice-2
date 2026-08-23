@@ -1,0 +1,22 @@
+---
+title: Mein Blog
+---
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title }}</title>
+</head>
+<body>
+  <h1>{{ title }}</h1>
+
+  {% for block in arena.contents %}
+    <article>
+      {% if block.title %}<h2>{{ block.title }}</h2>{% endif %}
+      {% if block.image %}<img src="{{ block.image.original.url }}" style="max-width: 400px;">{% endif %}
+      {% if block.description %}<p>{{ block.description }}</p>{% endif %}
+      {% if block.content %}<p>{{ block.content }}</p>{% endif %}
+    </article>
+  {% endfor %}
+</body>
+</html>

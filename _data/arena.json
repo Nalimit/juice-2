@@ -1,0 +1,251 @@
+{
+  "id": 5608862,
+  "title": "Juice",
+  "created_at": "2026-08-23T11:37:39.513Z",
+  "updated_at": "2026-08-23T12:26:39.147Z",
+  "added_to_at": "2026-08-23T12:26:37.926Z",
+  "published": true,
+  "open": true,
+  "collaboration": false,
+  "collaborator_count": 0,
+  "slug": "juice-tourle8eul0",
+  "length": 2,
+  "kind": "default",
+  "status": "public",
+  "user_id": 514478,
+  "manifest": {
+    "key": "uploads/:uuid/${filename}",
+    "AWSAccessKeyId": "AKIAYPX7J2CK5GR4GF5E",
+    "bucket": "https://s3.amazonaws.com/arena_images-temp/",
+    "success_action_status": "201",
+    "policy": "eydleHBpcmF0aW9uJzogJzIwMjYtMDgtMzBUMTI6Mjc6MzYuMDAwWicsCiAgICAgICAgJ2NvbmRpdGlvbnMnOiBbCiAgICAgICAgICB7J2J1Y2tldCc6ICdhcmVuYV9pbWFnZXMtdGVtcCd9LAogICAgICAgICAgWydzdGFydHMtd2l0aCcsICcka2V5JywgJyddLAogICAgICAgICAgeydhY2wnOiAncHVibGljLXJlYWQnfSwKICAgICAgICAgIHsnc3VjY2Vzc19hY3Rpb25fc3RhdHVzJzogJzIwMSd9LAogICAgICAgICAgWydjb250ZW50LWxlbmd0aC1yYW5nZScsIDAsIDI2MjE0NDAwMF0sCiAgICAgICAgICBbJ3N0YXJ0cy13aXRoJywnJENvbnRlbnQtVHlwZScsJyddCiAgICAgICAgXQogICAgfQ==",
+    "acl": "public-read",
+    "signature": "IqfhPNMwdw1nVPAob0LpJunMGZM=",
+    "expires": "2026-08-30T12:27:36.000Z"
+  },
+  "contents": [
+    {
+      "title": "",
+      "updated_at": "2026-08-23T12:20:58.428Z",
+      "created_at": "2026-08-23T12:20:58.404Z",
+      "state": "available",
+      "comment_count": 0,
+      "generated_title": "Untitled",
+      "content_html": "<p>this will be an ongoing chronology</p>",
+      "description_html": "",
+      "visibility": "public",
+      "content": "this will be an ongoing chronology",
+      "description": "",
+      "source": null,
+      "image": null,
+      "embed": null,
+      "attachment": null,
+      "metadata": null,
+      "id": 49748293,
+      "base_class": "Block",
+      "class": "Text",
+      "user": {
+        "created_at": "2023-04-17T07:18:50.247Z",
+        "slug": "sophia-brinkmann",
+        "username": "Sophia Brinkmann",
+        "first_name": "Sophia",
+        "last_name": "Brinkmann",
+        "full_name": "Sophia Brinkmann",
+        "avatar": "",
+        "avatar_image": {
+          "thumb": "",
+          "display": ""
+        },
+        "channel_count": 55,
+        "following_count": 39,
+        "profile_id": 2133230,
+        "follower_count": 10,
+        "initials": "SB",
+        "can_index": true,
+        "metadata": {
+          "description": null
+        },
+        "is_premium": true,
+        "is_lifetime_premium": false,
+        "is_supporter": false,
+        "is_exceeding_connections_limit": false,
+        "is_confirmed": true,
+        "is_pending_reconfirmation": false,
+        "is_pending_confirmation": false,
+        "badge": "premium",
+        "id": 514478,
+        "base_class": "User",
+        "class": "User"
+      },
+      "position": 1,
+      "selected": false,
+      "connection_id": 104174221,
+      "connected_at": "2026-08-23T12:20:58.415Z",
+      "connected_by_user_id": 514478,
+      "connected_by_username": "Sophia Brinkmann",
+      "connected_by_user_slug": "sophia-brinkmann"
+    },
+    {
+      "title": "Screenshot 2026-07-27 at 21.10.36",
+      "updated_at": "2026-08-23T12:26:40.380Z",
+      "created_at": "2026-08-23T12:26:36.299Z",
+      "state": "available",
+      "comment_count": 0,
+      "generated_title": "Screenshot 2026-07-27 at 21.10.36",
+      "content_html": "<p>/\"‘ﬁ volksbuehne_berlin and 4 others</p>\n\n<p>In German and English</p>\n\n<p>&amp; volksbuehne_berlin Perfection von/by Anta Recke<br>\n@anta.recke</p>\n\n<p>Nach dem Roman von Vincenzo Latronico /Based on the novel<br>\nby Vincenzo Latronico @v.latronico</p>\n\n<p>2.10.<br>\nUrauffiihrung/ World Premiere<br>\nAnschl Premierenparty und Eroffnung des Praters an der</p>\n\n<p>=</p>\n\n<p>Kastanienallee/<br>\nFollowed by Premiere Party and the Opening of the Prater at<br>\nKastanienalleee</p>\n\n<p>@ Die Oktober-Vorstellungen sind im Vorverkauf! Die</p>\n\n<p>Produktion lauft vorerst nur noch bis zum 12. November! /<br>\nn a eC e Don’t wait: October performances are now on sale! The<br>\n. o duction i tl heduled t I til 12<br>\nNach dem Roman von Vincenzo Latronico / production s Curre.n v scheduled to run only unti<br>\n&amp; 2 November. Tickets: volksbuehne-berlin.de<br>\nBased on the novel by Vincenzo Latronico</p>\n\n<p>Fr/Fri__ 2.10. 20:00<br>\nSo/Sun_4.10. 20:00<br>\nMo/Mon 5.10. 20:00<br>\n. . Do/Thu 8.10.  20:00 . .<br>\nFreitag / Friday Fr/Fri__ 9.10. 20:00 Freitag / Friday</p>\n\n<p>':;//v::: :g:g :ggg Regie: Anta Recke @anta.recke<br>\nFr/Fri 16.10. 20:00 Biihne: Marta Dyachenko @martadyach<br>\nB B Mo/Mon 19.10. 20:00 = 5 Kostilime: Pola Kardum @polakardum, Anta Recke</p>\n\n<p>Di/Tue 20.10. 20:00 Lichtdesign: Sebastian Mahler<br>\nMi/Wed 21.10. 20:00 Musik: Ted Gaier</p>\n\n<p>Urauffiithrung / Mo/Mon 26.10. 20:00 Dramaturgie: Christoph Gurk @christophgurkbln, Leonie<br>\nPremiere Jenning @carrierecoach</p>\n\n<p>Mit/With: Inga Busch @busch_inga, Marie Goyette<br>\n@marie_goyette, Benjamin Radjaipour @benjaminradjaipour,<br>\nDamian Rebgetz @drebgetz, Joyce Sanha @joycesanha<br>\nLive-Musik: Ted Gaier</p>\n\n<p>Im Vorverkauf /<br>\nAdvance<br>\nticket sales</p>\n\n<p>*</p>\n\n<p>20:00 20:00 Anta Reckes Perfection eroffnet den wieder zur Volksbiihne<br>\ni gehodrenden Prater an der Kastanienallee!</p>\n\n<p>In Perfection findet sich das Publikum in einer Arena wieder, in<br>\nder mit Vincenzo Latronicos Die Perfektionen (im letzten Jahr</p>\n\n<p>Prater an der Kastanienallee QY Y n</p>\n\n<p>G Liked by duyguagal and 183 others</p>\n\n<p>volksbuehne-berlin.de</p>\n\n<p>@ |Add a comment...</p>",
+      "description_html": "",
+      "visibility": "public",
+      "content": "/\"‘ﬁ volksbuehne_berlin and 4 others\n\nIn German and English\n\n&amp; volksbuehne_berlin Perfection von/by Anta Recke\n@anta.recke\n\nNach dem Roman von Vincenzo Latronico /Based on the novel\nby Vincenzo Latronico @v.latronico\n\n2.10.\nUrauffiihrung/ World Premiere\nAnschl Premierenparty und Eroffnung des Praters an der\n\n=\n\nKastanienallee/\nFollowed by Premiere Party and the Opening of the Prater at\nKastanienalleee\n\n@ Die Oktober-Vorstellungen sind im Vorverkauf! Die\n\nProduktion lauft vorerst nur noch bis zum 12. November! /\nn a eC e Don’t wait: October performances are now on sale! The\n. o duction i tl heduled t I til 12\nNach dem Roman von Vincenzo Latronico / production s Curre.n v scheduled to run only unti\n&amp; 2 November. Tickets: volksbuehne-berlin.de\nBased on the novel by Vincenzo Latronico\n\nFr/Fri__ 2.10. 20:00\nSo/Sun_4.10. 20:00\nMo/Mon 5.10. 20:00\n. . Do/Thu 8.10.  20:00 . .\nFreitag / Friday Fr/Fri__ 9.10. 20:00 Freitag / Friday\n\n':;//v::: :g:g :ggg Regie: Anta Recke @anta.recke\nFr/Fri 16.10. 20:00 Biihne: Marta Dyachenko @martadyach\nB B Mo/Mon 19.10. 20:00 = 5 Kostilime: Pola Kardum @polakardum, Anta Recke\n\nDi/Tue 20.10. 20:00 Lichtdesign: Sebastian Mahler\nMi/Wed 21.10. 20:00 Musik: Ted Gaier\n\nUrauffiithrung / Mo/Mon 26.10. 20:00 Dramaturgie: Christoph Gurk @christophgurkbln, Leonie\nPremiere Jenning @carrierecoach\n\nMit/With: Inga Busch @busch_inga, Marie Goyette\n@marie_goyette, Benjamin Radjaipour @benjaminradjaipour,\nDamian Rebgetz @drebgetz, Joyce Sanha @joycesanha\nLive-Musik: Ted Gaier\n\nIm Vorverkauf /\nAdvance\nticket sales\n\n*\n\n20:00 20:00 Anta Reckes Perfection eroffnet den wieder zur Volksbiihne\ni gehodrenden Prater an der Kastanienallee!\n\nIn Perfection findet sich das Publikum in einer Arena wieder, in\nder mit Vincenzo Latronicos Die Perfektionen (im letzten Jahr\n\nPrater an der Kastanienallee QY Y n\n\nG Liked by duyguagal and 183 others\n\nvolksbuehne-berlin.de\n\n@ |Add a comment...\n",
+      "description": "",
+      "source": null,
+      "image": {
+        "filename": "837b5301266cc5b2cd99f673dce75efb.png",
+        "content_type": "image/png",
+        "updated_at": "2026-08-23T12:26:37.514Z",
+        "thumb": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0ODM2MC9vcmlnaW5hbF84MzdiNTMwMTI2NmNjNWIyY2Q5OWY2NzNkY2U3NWVmYi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjQwMCwiaGVpZ2h0Ijo0MDAsImZpdCI6Imluc2lkZSIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX0sIndlYnAiOnsicXVhbGl0eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=?bc=0"
+        },
+        "square": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0ODM2MC9vcmlnaW5hbF84MzdiNTMwMTI2NmNjNWIyY2Q5OWY2NzNkY2U3NWVmYi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjQ0MCwiaGVpZ2h0Ijo0NDAsImZpdCI6ImNvdmVyIiwid2l0aG91dEVubGFyZ2VtZW50IjpmYWxzZX0sIndlYnAiOnsicXVhbGl0eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=?bc=0"
+        },
+        "display": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0ODM2MC9vcmlnaW5hbF84MzdiNTMwMTI2NmNjNWIyY2Q5OWY2NzNkY2U3NWVmYi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6MTIwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==?bc=0"
+        },
+        "large": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0ODM2MC9vcmlnaW5hbF84MzdiNTMwMTI2NmNjNWIyY2Q5OWY2NzNkY2U3NWVmYi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE4MDAsImhlaWdodCI6MTgwMCwiZml0IjoiaW5zaWRlIiwid2l0aG91dEVubGFyZ2VtZW50Ijp0cnVlfSwid2VicCI6eyJxdWFsaXR5Ijo3NX0sImpwZWciOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==?bc=0"
+        },
+        "original": {
+          "url": "https://d2w9rnfcy7mm78.cloudfront.net/49748360/original_837b5301266cc5b2cd99f673dce75efb.png?1787487997?bc=0",
+          "file_size": 1390023,
+          "file_size_display": "1.33 MB"
+        }
+      },
+      "embed": null,
+      "attachment": null,
+      "metadata": {
+        "automated_nsfw": "false"
+      },
+      "id": 49748360,
+      "base_class": "Block",
+      "class": "Image",
+      "user": {
+        "created_at": "2023-04-17T07:18:50.247Z",
+        "slug": "sophia-brinkmann",
+        "username": "Sophia Brinkmann",
+        "first_name": "Sophia",
+        "last_name": "Brinkmann",
+        "full_name": "Sophia Brinkmann",
+        "avatar": "",
+        "avatar_image": {
+          "thumb": "",
+          "display": ""
+        },
+        "channel_count": 55,
+        "following_count": 39,
+        "profile_id": 2133230,
+        "follower_count": 10,
+        "initials": "SB",
+        "can_index": true,
+        "metadata": {
+          "description": null
+        },
+        "is_premium": true,
+        "is_lifetime_premium": false,
+        "is_supporter": false,
+        "is_exceeding_connections_limit": false,
+        "is_confirmed": true,
+        "is_pending_reconfirmation": false,
+        "is_pending_confirmation": false,
+        "badge": "premium",
+        "id": 514478,
+        "base_class": "User",
+        "class": "User"
+      },
+      "position": 2,
+      "selected": false,
+      "connection_id": 104174412,
+      "connected_at": "2026-08-23T12:26:36.308Z",
+      "connected_by_user_id": 514478,
+      "connected_by_username": "Sophia Brinkmann",
+      "connected_by_user_slug": "sophia-brinkmann"
+    }
+  ],
+  "base_class": "Channel",
+  "page": 1,
+  "per": 20,
+  "collaborators": [],
+  "follower_count": 0,
+  "share_link": null,
+  "metadata": {
+    "description": null
+  },
+  "class_name": "Channel",
+  "can_index": true,
+  "nsfw?": false,
+  "owner": {
+    "created_at": "2023-04-17T07:18:50.247Z",
+    "slug": "sophia-brinkmann",
+    "username": "Sophia Brinkmann",
+    "first_name": "Sophia",
+    "last_name": "Brinkmann",
+    "full_name": "Sophia Brinkmann",
+    "avatar": "",
+    "avatar_image": {
+      "thumb": "",
+      "display": ""
+    },
+    "channel_count": 55,
+    "following_count": 39,
+    "profile_id": 2133230,
+    "follower_count": 10,
+    "initials": "SB",
+    "can_index": true,
+    "metadata": {
+      "description": null
+    },
+    "is_premium": true,
+    "is_lifetime_premium": false,
+    "is_supporter": false,
+    "is_exceeding_connections_limit": false,
+    "is_confirmed": true,
+    "is_pending_reconfirmation": false,
+    "is_pending_confirmation": false,
+    "badge": "premium",
+    "id": 514478,
+    "base_class": "User",
+    "class": "User"
+  },
+  "user": {
+    "created_at": "2023-04-17T07:18:50.247Z",
+    "slug": "sophia-brinkmann",
+    "username": "Sophia Brinkmann",
+    "first_name": "Sophia",
+    "last_name": "Brinkmann",
+    "full_name": "Sophia Brinkmann",
+    "avatar": "",
+    "avatar_image": {
+      "thumb": "",
+      "display": ""
+    },
+    "channel_count": 55,
+    "following_count": 39,
+    "profile_id": 2133230,
+    "follower_count": 10,
+    "initials": "SB",
+    "can_index": true,
+    "metadata": {
+      "description": null
+    },
+    "is_premium": true,
+    "is_lifetime_premium": false,
+    "is_supporter": false,
+    "is_exceeding_connections_limit": false,
+    "is_confirmed": true,
+    "is_pending_reconfirmation": false,
+    "is_pending_confirmation": false,
+    "badge": "premium",
+    "id": 514478,
+    "base_class": "User",
+    "class": "User"
+  }
+}
