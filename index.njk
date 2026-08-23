@@ -20,8 +20,8 @@ title: JUICE
 
     h1 {
       font-size: 1.1rem;
-      font-weight: 600;
-      margin-bottom: 2.5rem;
+      font-weight: 400;
+      margin-bottom: 0.5rem;
       letter-spacing: -0.02em;
     }
 
@@ -37,9 +37,10 @@ title: JUICE
 
     article h2 {
       font-size: 1.1rem;
-      font-weight: 600;
+      font-weight: 400;
       margin-bottom: 0.5rem;
     }
+
 
     article img {
       max-width: 100%;
@@ -62,8 +63,9 @@ title: JUICE
     {% if block.title %}<h2>{{ block.title }}</h2>{% endif %}
 
     {% if block.class == "Image" %}
-      <img src="{{ block.image.original.url }}">
       {% if block.description %}<p>{{ block.description }}</p>{% endif %}
+     <img src="{{ block.image.original.url }}">
+
     {% elif block.class == "Text" %}
       <p>{{ block.content }}</p>
     {% else %}
