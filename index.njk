@@ -57,7 +57,7 @@ title: JUICE
 <body>
   <h1>{{ title }}</h1>
 
-{% for block in arena.contents %}
+{% for block in arena.contents | reverse %}
   <article>
     {% if block.title %}<h2>{{ block.title }}</h2>{% endif %}
 
