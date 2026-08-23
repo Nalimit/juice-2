@@ -2,14 +2,14 @@
   "id": 5608862,
   "title": "Juice",
   "created_at": "2026-08-23T11:37:39.513Z",
-  "updated_at": "2026-08-23T13:03:49.014Z",
-  "added_to_at": "2026-08-23T13:03:48.982Z",
+  "updated_at": "2026-08-23T13:27:43.728Z",
+  "added_to_at": "2026-08-23T13:27:43.700Z",
   "published": true,
   "open": true,
   "collaboration": false,
   "collaborator_count": 0,
   "slug": "juice-tourle8eul0",
-  "length": 3,
+  "length": 4,
   "kind": "default",
   "status": "public",
   "user_id": 514478,
@@ -18,10 +18,10 @@
     "AWSAccessKeyId": "AKIAYPX7J2CK5GR4GF5E",
     "bucket": "https://s3.amazonaws.com/arena_images-temp/",
     "success_action_status": "201",
-    "policy": "eydleHBpcmF0aW9uJzogJzIwMjYtMDgtMzBUMTM6MDU6MDMuMDAwWicsCiAgICAgICAgJ2NvbmRpdGlvbnMnOiBbCiAgICAgICAgICB7J2J1Y2tldCc6ICdhcmVuYV9pbWFnZXMtdGVtcCd9LAogICAgICAgICAgWydzdGFydHMtd2l0aCcsICcka2V5JywgJyddLAogICAgICAgICAgeydhY2wnOiAncHVibGljLXJlYWQnfSwKICAgICAgICAgIHsnc3VjY2Vzc19hY3Rpb25fc3RhdHVzJzogJzIwMSd9LAogICAgICAgICAgWydjb250ZW50LWxlbmd0aC1yYW5nZScsIDAsIDI2MjE0NDAwMF0sCiAgICAgICAgICBbJ3N0YXJ0cy13aXRoJywnJENvbnRlbnQtVHlwZScsJyddCiAgICAgICAgXQogICAgfQ==",
+    "policy": "eydleHBpcmF0aW9uJzogJzIwMjYtMDgtMzBUMTM6Mjg6MTIuMDAwWicsCiAgICAgICAgJ2NvbmRpdGlvbnMnOiBbCiAgICAgICAgICB7J2J1Y2tldCc6ICdhcmVuYV9pbWFnZXMtdGVtcCd9LAogICAgICAgICAgWydzdGFydHMtd2l0aCcsICcka2V5JywgJyddLAogICAgICAgICAgeydhY2wnOiAncHVibGljLXJlYWQnfSwKICAgICAgICAgIHsnc3VjY2Vzc19hY3Rpb25fc3RhdHVzJzogJzIwMSd9LAogICAgICAgICAgWydjb250ZW50LWxlbmd0aC1yYW5nZScsIDAsIDI2MjE0NDAwMF0sCiAgICAgICAgICBbJ3N0YXJ0cy13aXRoJywnJENvbnRlbnQtVHlwZScsJyddCiAgICAgICAgXQogICAgfQ==",
     "acl": "public-read",
-    "signature": "n7YiBQMZ5TnPM2WjH6r/9s9WgdQ=",
-    "expires": "2026-08-30T13:05:03.000Z"
+    "signature": "fetsDNNBoQsfVcrly8z7qC1JHBU=",
+    "expires": "2026-08-30T13:28:12.000Z"
   },
   "contents": [
     {
@@ -249,6 +249,106 @@
       "selected": false,
       "connection_id": 104175805,
       "connected_at": "2026-08-23T13:03:47.449Z",
+      "connected_by_user_id": 514478,
+      "connected_by_username": "Sophia Brinkmann",
+      "connected_by_user_slug": "sophia-brinkmann"
+    },
+    {
+      "title": "Fred - 16th June 2026 by Operator",
+      "updated_at": "2026-08-23T13:27:43.749Z",
+      "created_at": "2026-08-23T13:27:41.322Z",
+      "state": "available",
+      "comment_count": 0,
+      "generated_title": "Fred - 16th June 2026 by Operator",
+      "content_html": null,
+      "description_html": "<p>My guest mix focuses on experimental electronic and industrial sounds for a trippy electronica mix. Breakbeat, leftfield, meditation music. <a href=\"http://www.operator-radio.com\" rel=\"nofollow noopener\">www.operator-radio.com</a></p>",
+      "visibility": "public",
+      "content": null,
+      "description": "My guest mix focuses on experimental electronic and industrial sounds for a trippy electronica mix. Breakbeat, leftfield, meditation music. www.operator-radio.com",
+      "source": {
+        "url": "https://soundcloud.com/operator-radio/fred-16th-june-2026?ref=whatsapp&p=i&c=0&si=19668A4DD6534210A9BD1FF28E70F439&utm_source=whatsapp&utm_medium=message&utm_campaign=social_sharing",
+        "title": "Fred - 16th June 2026 by Operator",
+        "provider": {
+          "name": "SoundCloud",
+          "url": "https://soundcloud.com"
+        }
+      },
+      "image": {
+        "filename": "1322dec590b5de9716916b97093c1078.jpeg",
+        "content_type": "image/jpeg",
+        "updated_at": "2026-08-23T13:27:43.563Z",
+        "thumb": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0OTE4OC9vcmlnaW5hbF8xMzIyZGVjNTkwYjVkZTk3MTY5MTZiOTcwOTNjMTA3OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0MDAsImhlaWdodCI6NDAwLCJmaXQiOiJpbnNpZGUiLCJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWV9LCJ3ZWJwIjp7InF1YWxpdHkiOjc1fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19?bc=0"
+        },
+        "square": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0OTE4OC9vcmlnaW5hbF8xMzIyZGVjNTkwYjVkZTk3MTY5MTZiOTcwOTNjMTA3OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo0NDAsImhlaWdodCI6NDQwLCJmaXQiOiJjb3ZlciIsIndpdGhvdXRFbmxhcmdlbWVudCI6ZmFsc2V9LCJ3ZWJwIjp7InF1YWxpdHkiOjc1fSwianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbH19?bc=0"
+        },
+        "display": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0OTE4OC9vcmlnaW5hbF8xMzIyZGVjNTkwYjVkZTk3MTY5MTZiOTcwOTNjMTA3OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwLCJoZWlnaHQiOjEyMDAsImZpdCI6Imluc2lkZSIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX0sIndlYnAiOnsicXVhbGl0eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=?bc=0"
+        },
+        "large": {
+          "url": "https://images.are.na/eyJidWNrZXQiOiJhcmVuYV9pbWFnZXMiLCJrZXkiOiI0OTc0OTE4OC9vcmlnaW5hbF8xMzIyZGVjNTkwYjVkZTk3MTY5MTZiOTcwOTNjMTA3OC5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxODAwLCJoZWlnaHQiOjE4MDAsImZpdCI6Imluc2lkZSIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX0sIndlYnAiOnsicXVhbGl0eSI6NzV9LCJqcGVnIjp7InF1YWxpdHkiOjc1fSwicm90YXRlIjpudWxsfX0=?bc=0"
+        },
+        "original": {
+          "url": "https://d2w9rnfcy7mm78.cloudfront.net/49749188/original_1322dec590b5de9716916b97093c1078.jpeg?1787491663?bc=0",
+          "file_size": 86641,
+          "file_size_display": "84.6 KB"
+        }
+      },
+      "embed": {
+        "url": null,
+        "type": "rich",
+        "title": null,
+        "author_name": "Operator",
+        "author_url": "https://soundcloud.com/operator-radio",
+        "source_url": null,
+        "thumbnail_url": null,
+        "width": 500,
+        "height": 500,
+        "html": "<iframe class=\"embedly-embed\" src=\"https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fw.soundcloud.com%2Fplayer%2F%3Fvisual%3Dtrue%26url%3Dhttps%253A%252F%252Fapi.soundcloud.com%252Ftracks%252F2341106966%26show_artwork%3Dtrue&wmode=transparent&display_name=SoundCloud&url=https%3A%2F%2Fsoundcloud.com%2Foperator-radio%2Ffred-16th-june-2026%3Fref%3Dwhatsapp%26p%3Di%26c%3D0%26si%3D19668A4DD6534210A9BD1FF28E70F439%26utm_source%3Dwhatsapp%26utm_medium%3Dmessage%26utm_campaign%3Dsocial_sharing&image=https%3A%2F%2Fi1.sndcdn.com%2Fartworks-jg5FUskkI90r6Ax9-9u6RiQ-t500x500.jpg&type=text%2Fhtml&schema=soundcloud\" width=\"500\" height=\"500\" scrolling=\"no\" title=\"SoundCloud embed\" frameborder=\"0\" allow=\"autoplay; fullscreen; encrypted-media; picture-in-picture\" allowfullscreen=\"true\"></iframe>"
+      },
+      "attachment": null,
+      "metadata": null,
+      "id": 49749188,
+      "base_class": "Block",
+      "class": "Media",
+      "user": {
+        "created_at": "2023-04-17T07:18:50.247Z",
+        "slug": "sophia-brinkmann",
+        "username": "Sophia Brinkmann",
+        "first_name": "Sophia",
+        "last_name": "Brinkmann",
+        "full_name": "Sophia Brinkmann",
+        "avatar": "",
+        "avatar_image": {
+          "thumb": "",
+          "display": ""
+        },
+        "channel_count": 55,
+        "following_count": 39,
+        "profile_id": 2133230,
+        "follower_count": 10,
+        "initials": "SB",
+        "can_index": true,
+        "metadata": {
+          "description": null
+        },
+        "is_premium": true,
+        "is_lifetime_premium": false,
+        "is_supporter": false,
+        "is_exceeding_connections_limit": false,
+        "is_confirmed": true,
+        "is_pending_reconfirmation": false,
+        "is_pending_confirmation": false,
+        "badge": "premium",
+        "id": 514478,
+        "base_class": "User",
+        "class": "User"
+      },
+      "position": 4,
+      "selected": false,
+      "connection_id": 104176507,
+      "connected_at": "2026-08-23T13:27:41.338Z",
       "connected_by_user_id": 514478,
       "connected_by_username": "Sophia Brinkmann",
       "connected_by_user_slug": "sophia-brinkmann"
